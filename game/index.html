@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Lantern House Curling Club — 4 ends, 8 stones a side, 3 shot calls, 1 hammer</title>
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #2a1a0e;
+    display: flex; align-items: center; justify-content: center;
+    font-family: Georgia, serif;
+  }
+  #game {
+    width: min(100vw, calc(100vh * 16 / 9));
+    aspect-ratio: 16 / 9;
+    display: block;
+    cursor: crosshair;
+    box-shadow: 0 18px 60px rgba(0,0,0,0.55);
+    touch-action: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
